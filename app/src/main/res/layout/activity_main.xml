@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+<TextView
+    android:text="@string/Plogin"
+style="@style/HeaderTextStyle"
+    android:textSize="@dimen/textsize"
+    android:id="@+id/text"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/login"
+        android:id="@+id/login"
+        android:textSize="@dimen/textsize"
+        android:layout_marginTop="@dimen/margin"/>
+    <TextView
+        style="@style/HeaderTextStyle"
+        android:text="@string/Pmaila"
+        android:textSize="@dimen/textsize"
+        android:id="@id/text2"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/mail"
+        android:layout_marginTop="@dimen/margin"
+        android:textSize="@dimen/textsize"
+        android:id="@+id/mail"/>
+
+</LinearLayout>
